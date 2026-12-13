@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 9: Switch e Operador Ternário - Grupo 1 (12º7)</title>
+    <!-- Ligação ao ficheiro de estilos CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Eu Ensino JavaScript — Tema 9</h1>
+        <p class="subtitulo">Seleção Múltipla (<code>switch</code>) e Operador Ternário (<code>? :</code>)</p>
+
+        <!-- Exemplo 1: Estrutura SWITCH -->
+        <div class="card">
+            <h2>1. Simulador de Menu de Atendimento (<code>switch</code>)</h2>
+            <p>Escolhe uma opção (1 a 4) para testar a seleção múltipla:</p>
+            <input type="number" id="opcaoMenu" placeholder="Insere um número (1-4)" min="1" max="4">
+            <button onclick="verificarMenu()">Executar Switch</button>
+            <p id="resultadoSwitch" class="resultado"></p>
+        </div>
+
+        <!-- Exemplo 2: Operador Ternário -->
+        <div class="card">
+            <h2>2. Verificador Rápido de Aprovação (Operador Ternário)</h2>
+            <p>Insere a tua nota final (0 a 20 valores):</p>
+            <input type="number" id="notaAluno" placeholder="Ex: 15" min="0" max="20">
+            <button onclick="verificarNota()">Validar Nota</button>
+            <p id="resultadoTernario" class="resultado"></p>
+        </div>
+    </div>
+
+    <!-- Ligação ao ficheiro JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
